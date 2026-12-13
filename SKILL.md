@@ -12,7 +12,7 @@ Kyle's rule: every Claude run must be visible live in the phone app (Harness
 Remote) and in the Bionic chat. The ONLY way to delegate is `delegate.mjs`,
 which runs Claude as a normal vibe session on the Harness Bridge
 (`claude_cli.py --rpc`). Full protocol:
-`C:\Users\Kyle\Documents\Claude Projects\Remote Access App\DELEGATE.md`
+`C:\Users\Kyle\Documents\AI Projects\Remote Access App\DELEGATE.md`
 
 ## The flow
 
@@ -26,7 +26,7 @@ which runs Claude as a normal vibe session on the Harness Bridge
 3. Start the session:
 
 ```
-cd "C:\Users\Kyle\Documents\Claude Projects\Remote Access App"
+cd "C:\Users\Kyle\Documents\AI Projects\Remote Access App"
 node delegate.mjs start --cwd "<folder Claude works in>" --prompt-file "<prompt.txt>" [--model haiku|sonnet|opus|fable] [--effort low|medium|high] --title "<short title>"
    -> SESSION <id>
 ```
@@ -87,7 +87,7 @@ invisible); never use it for real work.
 
 ## What claude_cli.py itself is (reference)
 
-- Folder: `C:\Users\Kyle\Documents\Claude Projects\Coding Harness`
+- Folder: `C:\Users\Kyle\Documents\AI Projects\Coding Harness`
   (`claude_cli.py`, stdlib only, Python 3.14, runs with `py`).
 - Kyle runs the interactive REPL himself with `vibe` (or `py claude_cli.py`)
   in any terminal. The bridge runs it in `--rpc` mode for the live sessions.

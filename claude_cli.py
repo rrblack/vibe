@@ -2195,7 +2195,7 @@ def rpc_main(session_id):
 
 
 # ---------------- entrypoint ----------------
-DELEGATE_DIR = r"C:\Users\Kyle\Documents\Claude Projects\Remote Access App"
+DELEGATE_DIR = r"C:\Users\Kyle\Documents\AI Projects\Remote Access App"
 
 JSON_REFUSAL = f"""
 ==================================================================================
